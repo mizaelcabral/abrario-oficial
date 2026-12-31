@@ -12,9 +12,9 @@ const ContactFormTwo = () => {
                 <div className="contact-us-content">
                   <span>Telefone e WhatsApp</span>
                   <h5>
-                    <a href="tel:+5521982043786">(21) 98204-3786</a> <br />
+                    <a href="tel:+5521975290319">(21) 97529-0319</a> <br />
                     <a
-                      href="https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0"
+                      href="https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0"
                       target="_blank"
                       rel="noopener noreferrer"
                       style={{ fontSize: "14px", color: "#8833FF", fontWeight: 600 }}
@@ -58,7 +58,7 @@ const ContactFormTwo = () => {
                     const message = (form.elements.namedItem("message") as HTMLTextAreaElement)?.value || "";
                     const text = `Olá Abrario! Meu nome é ${name}. Mensagem: ${message}`;
                     window.open(
-                      `https://api.whatsapp.com/send/?phone=5521982043786&text=${encodeURIComponent(text)}`,
+                      `https://api.whatsapp.com/send/?phone=5521975290319&text=${encodeURIComponent(text)}`,
                       "_blank"
                     );
                   }}

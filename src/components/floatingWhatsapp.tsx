@@ -1,5 +1,5 @@
 const whatsappUrl =
-  "https://api.whatsapp.com/send/?phone=5521982043786&text=" +
+  "https://api.whatsapp.com/send/?phone=5521975290319&text=" +
   encodeURIComponent("Olá! Gostaria de falar com o atendimento da Abrario.") +
   "&type=phone_number&app_absent=0";
 

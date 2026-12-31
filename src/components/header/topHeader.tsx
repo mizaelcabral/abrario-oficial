@@ -19,7 +19,7 @@ const TopHeader = () => {
             <div className="content">
               <span>Telefone</span>
               <h5>
-                <a href="tel:+5521982043786">(21) 98204-3786</a>
+                <a href="tel:+5521975290319">(21) 97529-0319</a>
               </h5>
             </div>
           </div>
@@ -45,7 +45,7 @@ const TopHeader = () => {
             >
               <i className="fa-brands fa-facebook-f" />
             </a>
-            <a href="https://wa.me/5521982043786" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/5521975290319" target="_blank" rel="noopener noreferrer">
               <i className="fa-brands fa-whatsapp" />
             </a>
             <a

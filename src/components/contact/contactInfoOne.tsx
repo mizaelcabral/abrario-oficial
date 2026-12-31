@@ -52,7 +52,7 @@ const ContactInfoOne = () => {
                   </a>
                   <h6>
                     <span>Ligue:</span>
-                    <a href="tel:+5521982043786">(21) 98204-3786</a>
+                    <a href="tel:+5521975290319">(21) 97529-0319</a>
                   </h6>
                 </div>
               </div>

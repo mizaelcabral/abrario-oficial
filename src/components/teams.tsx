@@ -9,7 +9,7 @@ const teamData = [
       { icon: "fa-brands fa-facebook-f", url: "https://www.facebook.com/Abrariooficial" },
       {
         icon: "fa-brands fa-whatsapp",
-        url: "https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
+        url: "https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
       },
       { icon: "fa-brands fa-instagram", url: "https://www.instagram.com/abrariooficial/" },
       { icon: "fas fa-paper-plane", url: "#" },
@@ -24,7 +24,7 @@ const teamData = [
       { icon: "fa-brands fa-facebook-f", url: "https://www.facebook.com/Abrariooficial" },
       {
         icon: "fa-brands fa-whatsapp",
-        url: "https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
+        url: "https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
       },
       { icon: "fa-brands fa-instagram", url: "https://www.instagram.com/abrariooficial/" },
       { icon: "fas fa-paper-plane", url: "#" },
@@ -39,7 +39,7 @@ const teamData = [
       { icon: "fa-brands fa-facebook-f", url: "https://www.facebook.com/Abrariooficial" },
       {
         icon: "fa-brands fa-whatsapp",
-        url: "https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
+        url: "https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1+Abrario+estou+precisando+de+atendimento%21&type=phone_number&app_absent=0",
       },
       { icon: "fa-brands fa-instagram", url: "https://www.instagram.com/abrariooficial/" },
       { icon: "fas fa-paper-plane", url: "#" },

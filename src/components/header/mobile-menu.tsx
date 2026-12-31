@@ -233,13 +233,13 @@ const MobileMenu = ({
                         <i className="far fa-phone" />
                       </div>
                       <div className="offcanvas__contact-text">
-                        <Link to="tel:+5521982043786">(21) 98204-3786</Link>
+                        <Link to="tel:+5521975290319">(21) 97529-0319</Link>
                       </div>
                     </li>
                   </ul>
                   <div className="social-icon d-flex align-items-center">
                     <a
-                      href="https://wa.me/5521982043786"
+                      href="https://wa.me/5521975290319"
                       target="_blank"
                       rel="noopener noreferrer"
                       title="WhatsApp AbraRio"

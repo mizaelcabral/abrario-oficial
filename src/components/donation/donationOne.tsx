@@ -2,7 +2,7 @@ import { donationDataOne } from "@/data/donationData";
 
 const DonationOne = () => {
   const whatsappUrl =
-    "https://api.whatsapp.com/send/?phone=5521982043786&text=" +
+    "https://api.whatsapp.com/send/?phone=5521975290319&text=" +
     encodeURIComponent("Olá! Quero ajudar a Abrario doando") +
     "&type=phone_number&app_absent=0";
 

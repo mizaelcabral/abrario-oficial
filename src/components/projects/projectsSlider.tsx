@@ -47,7 +47,7 @@ const projectSlides = [
 
 const ProjectsSlider = () => {
   const whatsappEventUrl =
-    "https://api.whatsapp.com/send/?phone=5521982043786&text=" +
+    "https://api.whatsapp.com/send/?phone=5521975290319&text=" +
     encodeURIComponent("Olá! Quero que a Abrario participe de nosso evento.") +
     "&type=phone_number&app_absent=0";
 

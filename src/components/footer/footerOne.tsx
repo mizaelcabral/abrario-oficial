@@ -153,7 +153,7 @@ const FooterOne = () => {
                       <i className="fa-brands fa-facebook-f" />
                     </a>
                     <a
-                      href="https://wa.me/5521982043786"
+                      href="https://wa.me/5521975290319"
                       target="_blank"
                       rel="noopener noreferrer"
                       title="WhatsApp AbraRio"

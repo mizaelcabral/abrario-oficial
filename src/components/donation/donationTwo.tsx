@@ -49,7 +49,7 @@ const DonationTwo = ({
                   <div className="donation-content">
                     <h4>
                       <a
-                        href="https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1%21+Quero+ajudar+a+Abrario+doando&type=phone_number&app_absent=0"
+                        href="https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1%21+Quero+ajudar+a+Abrario+doando&type=phone_number&app_absent=0"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
@@ -68,7 +68,7 @@ const DonationTwo = ({
                       </li>
                     </ul>
                     <a
-                      href="https://api.whatsapp.com/send/?phone=5521982043786&text=Ol%C3%A1%21+Quero+ajudar+a+Abrario+doando&type=phone_number&app_absent=0"
+                      href="https://api.whatsapp.com/send/?phone=5521975290319&text=Ol%C3%A1%21+Quero+ajudar+a+Abrario+doando&type=phone_number&app_absent=0"
                       target="_blank"
                       rel="noopener noreferrer"
                       className={item.btnClass}
